@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="market-page">
+        <header class="top-area">
+            <div>
+                <h1>Məhsul seçimi</h1>
+            </div>
+        </header>
+
+        <section class="shop-board">
+            <div class="product-side" aria-label="Məhsullar">
+                <article class="item-row">
+                    <div class="item-info">
+                        <h3>Logitech MX Master 3S</h3>
+                        <p>Səssiz klikli simsiz mouse</p>
+                    </div>
+
+                    <div class="item-buy">
+                        <strong>189 AZN</strong>
+                        <button onclick="sebeteAt('Logitech MX Master 3S', 189, 0)">Seç</button>
+                    </div>
+                </article>
+
+                <article class="item-row sale-row">
+                    <div class="item-info">
+                        <span class="sale-note">-35 AZN endirim</span>
+                        <h3>Samsung Galaxy Buds FE</h3>
+                        <p>Aktiv səs-küy azaldılması</p>
+                    </div>
+
+                    <div class="item-buy">
+                        <strong>164 AZN</strong>
+                        <span class="before-price">199 AZN</span>
+                        <button onclick="sebeteAt('Samsung Galaxy Buds FE', 199, 35)">Seç</button>
+                    </div>
+                </article>
+
+                <article class="item-row sale-row">
+                    <div class="item-info">
+                        <span class="sale-note">-90 AZN endirim</span>
+                        <h3>Lenovo IdeaPad Slim</h3>
+                        <p>15.6 inch, gündəlik istifadə üçün</p>
+                    </div>
+
+                    <div class="item-buy">
+                        <strong>859 AZN</strong>
+                        <span class="before-price">949 AZN</span>
+                        <button onclick="sebeteAt('Lenovo IdeaPad Slim', 949, 90)">Seç</button>
+                    </div>
+                </article>
+
+                <article class="item-row">
+                    <div class="item-info">
+                        <h3>Canon Pixma Printer</h3>
+                        <p>Ev və ofis üçün rəngli printer</p>
+                    </div>
+
+                    <div class="item-buy">
+                        <strong>275 AZN</strong>
+                        <button onclick="sebeteAt('Canon Pixma Printer', 275, 0)">Seç</button>
+                    </div>
+                </article>
+
+                <article class="item-row sale-row">
+                    <div class="item-info">
+                        <span class="sale-note">-45 AZN endirim</span>
+                        <h3>Xiaomi Smart Band 8</h3>
+                        <p>İdman və gündəlik aktivlik izləmə</p>
+                    </div>
+
+                    <div class="item-buy">
+                        <strong>104 AZN</strong>
+                        <span class="before-price">149 AZN</span>
+                        <button onclick="sebeteAt('Xiaomi Smart Band 8', 149, 45)">Seç</button>
+                    </div>
+                </article>
+            </div>
+
+            <aside class="right-side" aria-label="Səbət və hesab">
+                <section class="total-panel">
+                    <h2>Hesab</h2>
+
+                    <div class="total-lines">
+                        <div class="line-item">
+                            <span>Malların ümumi qiyməti</span>
+                            <b id="umumiMebleg">0 AZN</b>
+                        </div>
+
+                        <div class="line-item discount-line">
+                            <span>Tətbiq edilən endirim</span>
+                            <b id="endirimMeblegi">- 0 AZN</b>
+                        </div>
+
+                        <div class="coupon-box">
+                            <label for="kuponFaizi">Kupon faizi</label>
+                            <input type="number" id="kuponFaizi" min="0" max="100" placeholder="0" oninput="hesabla()">
+                        </div>
+                    </div>
+
+                    <div class="pay-line">
+                        <span>Yekun məbləğ</span>
+                        <strong id="yekunMebleg">0 AZN</strong>
+                    </div>
+                </section>
+
+                <section class="basket-panel">
+                    <div class="basket-title">
+                        <h2>Səbət</h2>
+                        <span id="mehsulSayi">0</span>
+                    </div>
+
+                    <div id="sebetSiyahisi" class="basket-list">
+                        <p class="empty-note">Səbət boşdur.</p>
+                    </div>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
